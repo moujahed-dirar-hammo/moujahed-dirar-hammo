@@ -17,7 +17,7 @@ I am a **Translation & Interpretation student at Mu'tah University** and a **Web
 
 - 🌱 **Currently Exploring:** Linguistic AI Evaluation, Web Applications, and Localization Workflows.
 
-- 🤝 **Co-Founder:** **Translation Lab** — a student initiative organizing practical translation workshops across legal, media, cultural, and tourism domains.
+- 🤝 **Co-Founder:** **Translation Hub** — a student initiative organizing practical translation workshops across legal, media, cultural, and tourism domains.
 
 - 💡 **Focus Areas:** Front-End Development, Translation Technology (CAT Tools), and Digital Product Design.
 
